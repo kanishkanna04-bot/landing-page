@@ -4,11 +4,14 @@
 
 .body3{
     background-color: lightgray;
+    height:250px;
+    padding:0 100px;
+    
 }
 
 .xyz{
     background-color: #3882F6;
-    padding:10px 30px;
+    padding:10px 90px;
     margin:30px 30px;
 }
 
@@ -72,16 +75,22 @@ a{
     color:azure;
 }
 
+
 .uu{
     font-size:24px;
     color:#4A4A4A;
     font-style: italic;
+    width:600px;
+    padding:0 30px ;
+    
+    
 }
 
 .vv{
     font-size: 16px;
     font-weight: 900;
     color:#1F2937;
+    
 }
 
 .mm , .nn, .n button{
@@ -105,6 +114,7 @@ a{
     height:250px;
     align-items:center;
     justify-content: center;
+
 }
 
 .header{
@@ -139,9 +149,10 @@ a{
     
 }
 
-.body3 ,.body2 , .body1{
-    flex-basis:250px;
+.body2 , .body1{
     display: flex;
+    flex-basis:250px;
+    
     
 }
 
@@ -161,6 +172,7 @@ a{
     flex-direction: column;
     margin:20px;
     align-items: center  ;
+    padding-bottom: 20px;
     
 }
 
@@ -173,7 +185,7 @@ a{
 .body3{
     display: flex;
     flex-direction: column;
-    padding:30px 30px;
+    padding:30px 150px;
     justify-content:center;
 
 }
