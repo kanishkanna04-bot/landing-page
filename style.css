@@ -67,7 +67,7 @@ a{
 
 .imgg{
     height:120px;
-    width:300px;
+    
     background-color: #4A4A4A;
     color:azure;
 }
@@ -140,7 +140,7 @@ a{
 }
 
 .body3 ,.body2 , .body1{
-    height:250px;
+    flex-basis:250px;
     display: flex;
     
 }
@@ -153,6 +153,7 @@ a{
     display: flex;
     flex-direction: row;
     justify-content: center;
+    flex-wrap:wrap;
 }
 
 .combo{
@@ -198,18 +199,23 @@ li{
 }
 
 .c{
-    width:500px;
+    display:flex;
+    flex-direction: column;
+    flex-basis:500px;
+    flex-wrap: wrap;
 
 }
 
 .body1{
     
     display:flex;
-    
+    flex-direction: row;
+    flex-wrap: wrap;
     
     align-items:center;
     gap:20px;
-    padding:40px 30px;
+    padding:40px 0;
+    justify-content: center;
 }
 
 .aa{
@@ -224,15 +230,15 @@ li{
     margin:10px 0;
 }
 
-.c{
-    margin-left: 120px;
-}
+
 
 .imgg{
     
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-wrap: wrap;
+    flex-basis:300px;
     
 }
 
